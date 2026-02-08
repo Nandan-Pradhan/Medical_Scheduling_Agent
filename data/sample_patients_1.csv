@@ -1,0 +1,101 @@
+patient_id,name,dob,email,phone,primary_doctor,preferred_location,patient_type,insurance_carrier,member_id,group_number,last_visit,created_at
+1,Tarini Sathe,"""1947-06-22""",mlalla@hotmail.com,8798008739,Dr. Amit Sharma,Chennai,returning,ICICI Lombard,IND495816,GRP6759,26-08-2024,11-12-2024
+2,Himmat Tiwari,"""2022-07-12""",pihu64@yahoo.com,6062386487,Dr. Amit Sharma,Hyderabad,new,Max Bupa,IND276838,GRP6924,,08-05-2023
+3,Mahika Balakrishnan,"""1957-03-08""",ksule@dutta.com,261875969,Dr. Amit Sharma,Hyderabad,new,Religare Health,IND746929,GRP6028,,31-03-2024
+4,Saira Lall,"""2023-04-30""",navya22@hotmail.com,3464102255,Dr. Rajesh Kumar,Chennai,new,Religare Health,IND489706,GRP3347,,25-02-2024
+5,Neysa Rajan,"""1952-08-10""",tanya06@sen.com,9458271725,Dr. Arjun Patel,Kolkata,new,ICICI Lombard,IND615506,GRP3744,,28-02-2023
+6,Divij Kale,"""1994-07-11""",borahsiya@hotmail.com,9.19E+11,Dr. Arjun Patel,Hyderabad,new,New India Assurance,IND199044,GRP1920,,01-07-2023
+7,Tarini Boase,"""1995-11-21""",rajmannat@gmail.com,720289426,Dr. Arjun Patel,Bengaluru,returning,ICICI Lombard,IND684240,GRP7222,28-04-2025,30-09-2024
+8,Amani Bera,"""1963-08-13""",kalanavya@gmail.com,4285624011,Dr. Amit Sharma,Bengaluru,new,HDFC ERGO,IND552946,GRP4921,,13-11-2024
+9,Nehmat Kala,"""1950-03-09""",vlad@kohli-balasubramanian.biz,2786902406,Dr. Arjun Patel,Hyderabad,returning,Max Bupa,IND786658,GRP9148,19-08-2024,12-07-2024
+10,Mehul Kala,"""1950-02-28""",kartik64@joshi-saran.info,3892765986,Dr. Rajesh Kumar,Kolkata,returning,New India Assurance,IND412074,GRP8938,06-06-2025, 
+11,Pranay Shanker,"""2019-08-29""",jratta@gmail.com,6999615902,Dr. Sneha Mehta,Kolkata,new,New India Assurance,IND385286,GRP7325,,28-06-2025
+12,Misha Desai,"""1959-01-24""",anyakulkarni@yahoo.com,9.18E+11,Dr. Arjun Patel,Bengaluru,new,Max Bupa,IND540259,GRP9674,,28-09-2022
+13,Raghav Rana,"""1945-03-12""",majumdarsara@sahni.com,7118907822,Dr. Priya Nair,Mumbai,returning,Max Bupa,IND772180,GRP4972,09-09-2023,05-08-2025
+14,Parinaaz Sandhu,"""1981-01-26""",ubhattacharyya@gmail.com,2151594902,Dr. Amit Sharma,Delhi,returning,New India Assurance,IND861642,GRP4809,27-03-2025,05-10-2024
+15,Purab Golla,"""1971-07-14""",kismatkohli@gmail.com,2091161123,Dr. Rajesh Kumar,Hyderabad,new,Star Health,IND867742,GRP5717,,25-01-2024
+16,Kartik Hans,"""1977-12-18""",sekhonanya@vig.biz,6408927432,Dr. Arjun Patel,Chennai,returning,Max Bupa,IND142341,GRP8657,28-07-2025,17-03-2025
+17,Rasha Majumdar,"""2000-11-15""",vanya80@sinha.com,3218754899,Dr. Priya Nair,Chennai,returning,ICICI Lombard,IND303167,GRP6268,09-07-2025,30-10-2022
+18,Neysa Sachar,"""1977-07-11""",riaandhar@yahoo.com,7181865516,Dr. Sneha Mehta,Mumbai,new,ICICI Lombard,IND239680,GRP5438,,10-05-2023
+19,Dhanush Bhardwaj,"""2006-01-17""",lakshaysani@yahoo.com,9167264189,Dr. Arjun Patel,Delhi,returning,New India Assurance,IND856048,GRP2998,13-04-2025,10-07-2025
+20,Prerak Dixit,"""1949-01-29""",khareamani@yahoo.com,1171727487,Dr. Rajesh Kumar,Mumbai,returning,ICICI Lombard,IND631414,GRP2546,23-10-2024,07-12-2023
+21,Dishani Desai,"""1998-04-29""",keya41@gole.org,5137580914,Dr. Priya Nair,Bengaluru,new,Religare Health,IND290871,GRP4757,,03-04-2023
+22,Ivan Raj,"""1961-03-30""",vasasaanvi@kannan.biz,59063108,Dr. Amit Sharma,Chennai,new,HDFC ERGO,IND978579,GRP7261,,12-05-2025
+23,Tushar Kari,"""1970-05-28""",akarsh69@gmail.com,3820816865,Dr. Priya Nair,Delhi,returning,Star Health,IND353041,GRP3332,10-03-2025,14-08-2023
+24,Biju Khosla,"""1997-12-16""",qcomar@hotmail.com,3346791068,Dr. Priya Nair,Bengaluru,new,HDFC ERGO,IND907212,GRP9304,,10-02-2023
+25,Miraan Kumar,"""1938-06-29""",tiwariaarush@badal.com,5652006039,Dr. Amit Sharma,Kolkata,new,Max Bupa,IND234612,GRP1612,,08-12-2022
+26,Ehsaan Wali,"""1997-06-10""",kundakiaan@hotmail.com,9.16E+11,Dr. Arjun Patel,Hyderabad,new,Star Health,IND391409,GRP1172,,07-10-2024
+27,Vritika Chand,"""1981-01-14""",nehmatdugar@thakur-yadav.org,7710059576,Dr. Priya Nair,Pune,returning,New India Assurance,IND986111,GRP1699,30-06-2024,30-08-2025
+28,Hridaan Bajaj,"""2005-01-13""",tooryuvaan@saxena.net,1647651020,Dr. Rajesh Kumar,Bengaluru,new,Religare Health,IND218438,GRP4425,,25-12-2023
+29,Uthkarsh Srivastava,"""2015-05-06""",choudhuryarnav@bumb.org,1674248811,Dr. Arjun Patel,Bengaluru,returning,Max Bupa,IND428495,GRP8482,12-04-2024,28-11-2024
+30,Priyansh Dhaliwal,"""1974-08-12""",psolanki@hotmail.com,8720213763,Dr. Arjun Patel,Mumbai,returning,Religare Health,IND735544,GRP8535,06-07-2024,02-11-2022
+31,Uthkarsh Balay,"""1979-10-11""",lakshay67@gmail.com,6553603926,Dr. Priya Nair,Pune,new,Religare Health,IND676921,GRP4011,,06-01-2023
+32,Madhup Bhargava,"""2008-10-08""",arnavbanik@salvi.com,9.11E+11,Dr. Sneha Mehta,Pune,new,Star Health,IND879840,GRP8659,,19-01-2025
+33,Dhanuk Banerjee,"""1991-10-27""",kismat60@bakshi-sathe.net,9075859286,Dr. Priya Nair,Mumbai,new,Max Bupa,IND980752,GRP4577,,22-11-2022
+34,Ojas Wagle,"""1982-10-16""",reneebadami@gmail.com,4722539034,Dr. Rajesh Kumar,Chennai,returning,Max Bupa,IND511108,GRP7969,15-09-2024,16-11-2023
+35,Dishani Sandal,"""2013-08-25""",luthraaniruddh@toor.com,9.20E+11,Dr. Sneha Mehta,Bengaluru,returning,Max Bupa,IND507368,GRP6263,01-12-2023,28-03-2023
+36,Lakshit Gara,"""1959-08-20""",drishyaverma@hotmail.com,7886906532,Dr. Amit Sharma,Chennai,new,New India Assurance,IND307291,GRP2661,,17-08-2024
+37,Priyansh Ganguly,"""1949-04-24""",yakshitmane@khare.net,9.17E+11,Dr. Sneha Mehta,Mumbai,new,Max Bupa,IND874208,GRP2344,,23-10-2023
+38,Miraan Sarin,"""2001-03-21""",yuvaandhaliwal@hotmail.com,5833605332,Dr. Rajesh Kumar,Pune,new,Religare Health,IND728631,GRP5063,,19-08-2024
+39,Jhanvi Mangat,"""2007-04-19""",ebakshi@sachdev-wagle.com,7343058124,Dr. Priya Nair,Chennai,returning,Max Bupa,IND387418,GRP4232,23-09-2024,03-06-2024
+40,Saanvi Mahajan,"""1958-06-24""",vivaan72@hotmail.com,9.14E+11,Dr. Rajesh Kumar,Delhi,returning,Star Health,IND874136,GRP8704,13-05-2025,02-01-2023
+41,Oorja Raju,"""1953-11-02""",xgade@bhargava-tata.com,9244741869,Dr. Sneha Mehta,Chennai,new,Religare Health,IND614993,GRP2692,,02-06-2023
+42,Dharmajan Bansal,"""2013-05-06""",adira17@krish-dara.com,4464594139,Dr. Priya Nair,Mumbai,new,Max Bupa,IND796494,GRP2834,,16-01-2025
+43,Raghav Sarna,"""2003-06-30""",sakshamkrish@ramakrishnan-trivedi.com,9.14E+11,Dr. Rajesh Kumar,Chennai,returning,Max Bupa,IND401259,GRP1293,15-11-2024,27-03-2023
+44,Zaina Balan,"""1995-09-14""",bhatnagarindranil@yahoo.com,1323359896,Dr. Sneha Mehta,Chennai,returning,Star Health,IND732302,GRP8025,03-05-2024,07-03-2025
+45,Sahil Luthra,"""1947-06-29""",agrawalhunar@bhargava.com,7462012624,Dr. Arjun Patel,Pune,new,Religare Health,IND143571,GRP5672,,27-10-2023
+46,Dishani Gara,"""2021-01-18""",nityabir@aurora.com,6562973287,Dr. Arjun Patel,Pune,returning,HDFC ERGO,IND329594,GRP4091,12-07-2025,06-09-2023
+47,Urvi Dass,"""2005-01-12""",umajumdar@hotmail.com,5755366315,Dr. Priya Nair,Kolkata,returning,Star Health,IND993788,GRP5017,16-01-2025,09-05-2025
+48,Himmat Behl,"""1980-03-18""",shanayabora@goswami.biz,4790556811,Dr. Priya Nair,Bengaluru,new,Religare Health,IND255354,GRP1821,,27-07-2025
+49,Ela Ahuja,"""1972-08-30""",ltalwar@gmail.com,4682288649,Dr. Amit Sharma,Hyderabad,returning,HDFC ERGO,IND479628,GRP1747,05-12-2023,11-11-2022
+50,Miraan Dugar,"""1963-01-05""",madhavbera@dalia.net,9.12E+11,Dr. Sneha Mehta,Mumbai,returning,Max Bupa,IND480798,GRP3125,23-09-2024,17-01-2023
+51,Kashvi Sethi,"""1970-10-20""",jgrover@dhillon-dani.com,9.18E+11,Dr. Sneha Mehta,Pune,returning,Star Health,IND917430,GRP6687,19-05-2025,08-11-2022
+52,Pranay Bahri,"""2002-08-25""",keerdarshit@hotmail.com,6554524702,Dr. Arjun Patel,Pune,returning,Star Health,IND335421,GRP8502,06-02-2025,26-05-2025
+53,Gokul Mand,"""2002-07-06""",pbanerjee@dora.com,9.16E+11,Dr. Amit Sharma,Hyderabad,returning,Max Bupa,IND779643,GRP2750,10-03-2025,20-03-2023
+54,Divij Khanna,"""1960-08-18""",samraneysa@wable.com,8265966362,Dr. Arjun Patel,Bengaluru,returning,Religare Health,IND211272,GRP7279,09-09-2023,08-12-2022
+55,Bhamini Shroff,"""1942-01-14""",omahal@gmail.com,3045471815,Dr. Arjun Patel,Delhi,returning,ICICI Lombard,IND555437,GRP7805,30-07-2024,17-01-2024
+56,Romil Gandhi,"""1952-07-20""",qbora@saha.com,3900248343,Dr. Priya Nair,Hyderabad,returning,Star Health,IND975346,GRP2322,14-04-2025,09-11-2023
+57,Hunar Shankar,"""1994-08-18""",jgoswami@hotmail.com,1075504286,Dr. Amit Sharma,Pune,new,HDFC ERGO,IND894068,GRP6222,,26-08-2024
+58,Pari Dhar,"""2010-08-31""",krish99@gmail.com,9.11E+11,Dr. Arjun Patel,Kolkata,returning,Star Health,IND985544,GRP3238,15-06-2024,22-02-2025
+59,Farhan Viswanathan,"""1986-02-23""",rgoswami@gmail.com,5172541602,Dr. Rajesh Kumar,Kolkata,new,New India Assurance,IND178406,GRP4767,,05-05-2025
+60,Lakshay Bhakta,"""2020-12-10""",odalia@bora.com,487923123,Dr. Priya Nair,Hyderabad,returning,HDFC ERGO,IND404574,GRP2140,01-02-2024,02-06-2025
+61,Kiaan Gala,"""1948-05-30""",salvimahika@balakrishnan-aurora.com,9.15E+11,Dr. Priya Nair,Hyderabad,returning,ICICI Lombard,IND158485,GRP7447,16-07-2025,15-07-2024
+62,Abram Aggarwal,"""1994-06-16""",riaandeo@kaur.info,9.11E+11,Dr. Arjun Patel,Hyderabad,returning,ICICI Lombard,IND995452,GRP6693,14-09-2023,19-06-2023
+63,Samarth Banik,"""1937-12-12""",zara72@yahoo.com,505774595,Dr. Rajesh Kumar,Hyderabad,new,Star Health,IND975690,GRP5694,,16-12-2024
+64,Lagan Ravi,"""2002-10-03""",wkothari@thakkar-konda.com,1226086051,Dr. Sneha Mehta,Chennai,new,New India Assurance,IND460677,GRP3447,,15-01-2023
+65,Dhanuk Kade,"""1968-04-16""",kapadiamadhup@bansal-dhar.com,6276263641,Dr. Priya Nair,Bengaluru,returning,Max Bupa,IND402580,GRP8598,12-09-2023,22-01-2024
+66,Hridaan Kalla,"""2006-11-19""",keya74@hotmail.com,9.12E+11,Dr. Sneha Mehta,Pune,new,New India Assurance,IND322720,GRP8930,,23-11-2022
+67,Ishaan Chawla,"""2001-04-23""",neysabumb@deep-thaker.biz,3471812803,Dr. Arjun Patel,Mumbai,new,ICICI Lombard,IND614685,GRP1070,,05-04-2025
+68,Kabir Korpal,"""1941-11-01""",lkaul@rattan-kale.biz,1270129226,Dr. Sneha Mehta,Kolkata,new,New India Assurance,IND449439,GRP4514,,25-01-2024
+69,Kiaan Swamy,"""1983-12-27""",qmalhotra@yahoo.com,9.13E+11,Dr. Amit Sharma,Delhi,new,Star Health,IND937533,GRP8464,,07-04-2024
+70,Ela Hora,"""1954-06-24""",usachdeva@wali-sabharwal.org,7969901426,Dr. Sneha Mehta,Kolkata,new,Max Bupa,IND651563,GRP1930,,11-11-2023
+71,Aarna Kaul,"""1965-09-13""",bijuchacko@dave.com,9.12E+11,Dr. Amit Sharma,Pune,returning,New India Assurance,IND248767,GRP3182,25-10-2023,18-04-2025
+72,Riya Shroff,"""1951-01-28""",shamik55@yahoo.com,9.11E+11,Dr. Sneha Mehta,Kolkata,new,Religare Health,IND545416,GRP5752,,09-12-2024
+73,Bhavin Saini,"""2007-07-22""",heer35@gmail.com,3023406407,Dr. Rajesh Kumar,Pune,new,Star Health,IND351413,GRP7196,,26-12-2022
+74,Bhamini Kurian,"""1958-09-06""",pranay45@kaur.com,3529862020,Dr. Amit Sharma,Pune,new,ICICI Lombard,IND902956,GRP2535,,13-09-2024
+75,Himmat Shroff,"""2006-04-28""",krishnaprerak@kalla.info,9143202681,Dr. Amit Sharma,Bengaluru,returning,New India Assurance,IND833682,GRP2436,30-05-2025,24-09-2022
+76,Eva Bava,"""1985-01-19""",horasamar@datta.com,9832995474,Dr. Rajesh Kumar,Kolkata,returning,HDFC ERGO,IND966154,GRP1335,20-10-2023,30-01-2025
+77,Mahika Gera,"""1985-04-30""",ebajaj@dugar-borah.com,9.14E+11,Dr. Arjun Patel,Kolkata,returning,Star Health,IND480195,GRP7079,21-05-2025,17-11-2024
+78,Ahana  Chatterjee,"""1987-07-02""",qsachdev@bhattacharyya-batta.biz,9.14E+11,Dr. Sneha Mehta,Hyderabad,returning,Religare Health,IND494826,GRP1328,09-08-2025,19-09-2023
+79,Alisha Zacharia,"""2003-08-11""",usachar@mangal.org,510676287,Dr. Arjun Patel,Delhi,new,Max Bupa,IND249211,GRP7462,,01-07-2025
+80,Aarav Chanda,"""1972-12-17""",arhaanseth@dalal-bali.biz,7389672293,Dr. Amit Sharma,Mumbai,new,Max Bupa,IND418697,GRP5818,,17-02-2025
+81,Ivan Butala,"""1991-06-06""",shalvde@jayaraman-ranganathan.biz,9802512141,Dr. Rajesh Kumar,Hyderabad,new,Max Bupa,IND674301,GRP3806,,11-10-2022
+82,Samiha Ghose,"""2020-06-11""",chandraahana@mall.org,847477046,Dr. Amit Sharma,Pune,new,New India Assurance,IND616872,GRP8679,,27-09-2023
+83,Pranay Bobal,"""1949-10-20""",yohannankeya@toor.com,9.16E+11,Dr. Arjun Patel,Mumbai,new,ICICI Lombard,IND924838,GRP8968,,10-03-2024
+84,Akarsh Mangat,"""1960-02-20""",agoda@hotmail.com,9.17E+11,Dr. Rajesh Kumar,Bengaluru,new,HDFC ERGO,IND151929,GRP1485,,24-07-2023
+85,Hiran Basu,"""1970-09-16""",hbasak@yahoo.com,2475977779,Dr. Amit Sharma,Bengaluru,new,HDFC ERGO,IND410551,GRP9962,,27-01-2023
+86,Nirvi Kumer,"""1940-03-12""",ravinirvaan@hotmail.com,9.17E+11,Dr. Amit Sharma,Pune,returning,ICICI Lombard,IND568949,GRP5939,15-10-2024,17-12-2024
+87,Hazel Jaggi,"""1953-02-11""",sureshhridaan@yahoo.com,638713355,Dr. Sneha Mehta,Chennai,new,New India Assurance,IND801668,GRP5397,,30-09-2022
+88,Amani Khalsa,"""1973-04-05""",kgandhi@dhar-chanda.com,5636673168,Dr. Arjun Patel,Kolkata,new,HDFC ERGO,IND245176,GRP5148,,19-01-2025
+89,Keya Shetty,"""1948-08-30""",valaaarav@dass.org,9716503921,Dr. Rajesh Kumar,Hyderabad,new,Star Health,IND680146,GRP1678,,15-11-2024
+90,Hridaan Jani,"""1957-06-08""",bariaanvi@yahoo.com,2063662650,Dr. Amit Sharma,Bengaluru,new,New India Assurance,IND705220,GRP8192,,19-03-2024
+91,Seher Bhasin,"""2009-04-10""",urvi64@sawhney.com,9830113941,Dr. Sneha Mehta,Pune,returning,Star Health,IND225189,GRP5277,04-05-2025,11-04-2023
+92,Yuvraj  Doctor,"""1997-06-30""",samiaarna@yahoo.com,9.15E+11,Dr. Amit Sharma,Mumbai,returning,ICICI Lombard,IND921304,GRP7483,05-05-2024,31-12-2024
+93,Zaina Kapoor,"""1975-07-30""",prishabal@gmail.com,9.17E+11,Dr. Priya Nair,Hyderabad,returning,Max Bupa,IND135984,GRP4420,04-12-2023,09-04-2024
+94,Reyansh Sankar,"""1983-07-21""",jivin97@zacharia-banik.biz,4648137808,Dr. Rajesh Kumar,Kolkata,returning,Religare Health,IND811543,GRP4920,10-04-2025,05-12-2022
+95,Samarth Dutt,"""1994-05-08""",abram31@chana.com,3870220416,Dr. Arjun Patel,Delhi,returning,HDFC ERGO,IND210028,GRP2330,19-04-2024,19-10-2023
+96,Indranil Wadhwa,"""1964-07-12""",yasminmall@gmail.com,7592097624,Dr. Priya Nair,Pune,new,HDFC ERGO,IND238776,GRP4086,,06-04-2024
+97,Aaryahi Mangat,"""2017-03-29""",virkvanya@yahoo.com,2617089509,Dr. Arjun Patel,Kolkata,returning,New India Assurance,IND840764,GRP3790,27-01-2024,20-12-2023
+98,Rasha Majumdar,"""1958-07-21""",kohliumang@hotmail.com,3905215712,Dr. Rajesh Kumar,Chennai,returning,ICICI Lombard,IND353379,GRP9994,19-02-2025,07-05-2023
+99,Tiya Gole,"""2004-05-07""",bbhasin@yahoo.com,9874385050,Dr. Rajesh Kumar,Chennai,returning,ICICI Lombard,IND405236,GRP5968,29-10-2024,28-10-2024
+100,Jayant Dugal,"""1969-07-23""",ojaskeer@hotmail.com,5938483434,Dr. Arjun Patel,Chennai,new,New India Assurance,IND278902,GRP9694,,26-04-2025
